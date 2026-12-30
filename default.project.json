@@ -1,0 +1,22 @@
+{
+  "name": "QuantumComputer",
+  "tree": {
+    "$className": "DataModel",
+    "HttpService": { "$properties": { "HttpEnabled": true } },
+    "ServerScriptService": { "$path": "src/server" },
+    "StarterPlayer": {
+      "StarterPlayerScripts": { "$path": "src/client" }
+    },
+    "Workspace": {
+      "QuantumComputer": { "$path": "assets/QuantumComputer.rbxm" },
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": { "Anchored": true, "Size": [512, 16, 512], "Position": [0, -8, 0], "Color": [0.36, 0.36, 0.36] }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": { "Anchored": true, "Size": [12, 1, 12], "Position": [0, 0.5, 0] }
+      }
+    }
+  }
+}
